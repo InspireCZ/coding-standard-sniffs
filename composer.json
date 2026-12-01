@@ -46,10 +46,5 @@
         "platform": {
             "php": "8.5.0"
         }
-    },
-    "extra": {
-        "branch-alias": {
-            "dev-master": "2.0-dev"
-        }
     }
 }
